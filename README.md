@@ -1,5 +1,8 @@
 # devops-capstone-project
 
+![Build Status](https://github.com/Rimmer-zoom/devops-capstone-project/actions/workflows/ci-build.yaml/badge.svg)
+
+
 DevOps Capstone Project for the IBM DevOps and Software Engineering Professional Certificate.
 A customer accounts microservice built with TDD, CI/CD pipeline (Tekton on OpenShift),
 and deployment to Kubernetes.
